@@ -38,12 +38,6 @@ This project is a **Customer Churn Analysis Dashboard** built using **Power BI**
 
 The goal of this project is to help businesses understand customer retention trends and make data-driven decisions to reduce churn.
 
-## 📷 Dashboard Preview
 
-(Add screenshots of your dashboard here)
-
-## 👨‍💻 Author
-
-Erra
 
 ⭐ If you like this project, give it a star on GitHub!
